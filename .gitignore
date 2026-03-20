@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Addressables / generated data
+Assets/AddressableAssetsData/*/*.bin*
+
+# IDE and OS files
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DS_Store
+Thumbs.db
+
+# Auto-generated project files
+*.csproj
+*.unityproj
+*.sln
+*.tmp
+*.bak
+*.pidb.meta
+*.slnx
+
